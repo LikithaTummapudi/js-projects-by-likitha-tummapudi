@@ -1,8 +1,8 @@
 
 ## Screenshots
 
-![Sticky Notes Application](images/stickynotes1.png)
-![Sticky Notes Application](images/stickynotes2.png)
+![Sticky Notes Application](images/stickeynotes1.png)
+![Sticky Notes Application](images/stickeynotes2.png)
 
 # Sticky Notes
 
