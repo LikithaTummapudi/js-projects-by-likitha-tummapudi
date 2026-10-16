@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+   
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="Converter">
+        <h1>Currency Converter</h1>
+       
+        <form id="converterForm">
+            <label for="amount">Enter amount</label>
+            <input type='number' placeholder='100' id='amount'>
+           
+            <div class="currency-section">
+                <div>
+                    <select id="fromCurrency" required>
+                        <option value="USD">USD - United States Dollar</option>
+                    </select>
+                </div>
+           
+                <p>TO</p>
+           
+                <div>
+                    <select id="toCurrency" required>
+                        <option value="INR">INR - Indian Rupee</option>
+                    </select>
+                </div>            
+            </div>
+           
+            <button type="submit" id="convertButton">Convert</button>
+           
+        </form>
+       
+        <p id="result" class="result"></p>
+        <p id="error" class="error"></p>
+       
+       
+    </div>
+   
+    <script src="script.js"></script>
+</body>
